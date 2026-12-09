@@ -1,4 +1,4 @@
-const CACHE_NAME = 'EWriteup';
+const CACHE_NAME = 'EWriteup01';
 const ASSETS = [
   'WU_2026.html',
   'manifestwu.json',
