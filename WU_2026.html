@@ -1001,26 +1001,32 @@ window.onload = function()
     document.getElementById("codearea01").textContent = htmlContent000; // copy html code to textarea
     // copy html content of this program for modification
     
-    //localStorage.setItem('hdsc01', JSON.stringify(headerObject)); // copy header and script to local storage
+    localStorage.setItem('hdsc01', JSON.stringify(headerObject)); // copy header and script to local storage
 
     const valuea100 = localStorage.getItem('hdsc01');
-    if (valuea100) 
-      {
-    // get header, script, committee names from local storage [this one to make sure onload with latest edits]
-    headerObject = JSON.parse(localStorage.getItem('hdsc01')); // set header object as existing loacl storage 20250915
-    //rpnameObject = JSON.parse(localStorage.getItem('rpnm01')); // set committee object as existing loacl storage 20250915
     
-    //comteeObject = localStorage.getItem('cmtt01'); // 
-    // get header, script, committee names from local storage [this one to make sure onload with latest edits]
+/*
+   if (valuea100) 
+      {
+      // get header, script, committee names from local storage [this one to make sure onload with latest edits]
+      headerObject = JSON.parse(localStorage.getItem('hdsc01')); // set header object as existing loacl storage 20250915
+      //rpnameObject = JSON.parse(localStorage.getItem('rpnm01')); // set committee object as existing loacl storage 20250915
+      
+      //comteeObject = localStorage.getItem('cmtt01'); // 
+      // get header, script, committee names from local storage [this one to make sure onload with latest edits]
       }
+*/
+/* 
     if (!valuea100) 
       {
-    localStorage.setItem('hdsc01', JSON.stringify(headerObject)); // copy header and script to local storage
-    localStorage.setItem('rpnm01', JSON.stringify(rpnameObject)); // copy committee list to local storage 20250916
-    var value500 = [...comteeObject];
-    var value600 = JSON.stringify(value500);
-    localStorage.setItem('cmtt01', value600); // copy committee list to local
-      }
+      localStorage.setItem('hdsc01', JSON.stringify(headerObject)); // copy header and script to local storage
+      localStorage.setItem('rpnm01', JSON.stringify(rpnameObject)); // copy committee list to local storage 20250916
+      var value500 = [...comteeObject];
+      var value600 = JSON.stringify(value500);
+      localStorage.setItem('cmtt01', value600); // copy committee list to local
+      } 
+ */
+
     var eric1 = [...comteeObject];
     var valuec100 =  localStorage.getItem('hdsc01');
     var headerSel = document.getElementById("header");
